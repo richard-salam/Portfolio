@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richard Salame | Technical Writer</title>
+    <style>
+        /* Minimalist, steipete.me-inspired styling */
+        :root {
+            --text-color: #1a1a1a;
+            --link-color: #000000;
+            --meta-color: #666666;
+            --bg-color: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --text-color: #e0e0e0;
+                --link-color: #ffffff;
+                --meta-color: #999999;
+                --bg-color: #121212;
+            }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 4rem;
+            font-size: 1.1rem;
+        }
+
+        .logo {
+            font-weight: 600;
+        }
+
+        .nav-links a {
+            margin-left: 1.5rem;
+            text-decoration: none;
+            color: var(--text-color);
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            margin-bottom: 4rem;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--meta-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links a {
+            margin-right: 1.2rem;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+        }
+
+        .social-links a:hover {
+            border-bottom: 1px solid var(--text-color);
+        }
+
+        .post-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .post-item {
+            margin-bottom: 2.5rem;
+        }
+
+        .post-title {
+            font-size: 1.3rem;
+            margin: 0 0 0.3rem 0;
+            font-weight: 600;
+        }
+
+        .post-title a {
+            text-decoration: none;
+            color: var(--link-color);
+        }
+
+        .post-title a:hover {
+            text-decoration: underline;
+        }
+
+        .post-meta {
+            font-size: 0.9rem;
+            color: var(--meta-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .post-excerpt {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        footer {
+            margin-top: 5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--meta-color);
+            color: var(--meta-color);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Richard Salame</div>
+        <nav class="nav-links">
+            <a href="#posts">Posts</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <h1>Hi, I'm Richard.</h1>
+            <p>Technical writer based in Chennai. Balancing a 9-to-5 corporate job with deep-dive documentation and investigative reporting on migration, technology, and policy.</p>
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">X</a>
+                <a href="#">Email</a>
+            </div>
+        </section>
+
+        <section id="posts">
+            <ul class="post-list">
+                <li class="post-item">
+                    <h2 class="post-title"><a href="#">Documenting Systemic Policies & Administrative Frameworks</a></h2>
+                    <div class="post-meta">Published: May 6, 2024 &bull; 8 min read</div>
+                    <p class="post-excerpt">A technical breakdown of administrative corruption frameworks in Lebanon and how legal loopholes systematically impact intersecting identities.</p>
+                </li>
+                <li class="post-item">
+                    <h2 class="post-title"><a href="#">Language Access & Voting Interfaces</a></h2>
+                    <div class="post-meta">Published: Nov 5, 2018 &bull; 12 min read</div>
+                    <p class="post-excerpt">An analysis of translation limitations and UX challenges in the U.S. election voting systems for limited-English-proficiency users.</p>
+                </li>
+                <li class="post-item">
+                    <h2 class="post-title"><a href="#">Commercial Waste Zones: Implementation Guide</a></h2>
+                    <div class="post-meta">Published: Nov 5, 2019 &bull; 6 min read</div>
+                    <p class="post-excerpt">Detailing the New York City Council's structural breakdown of 20 commercial waste collection zones and the logistics of the rollout.</p>
+                </li>
+                 <li class="post-item">
+                    <h2 class="post-title"><a href="#">Facial Recognition & Surveillance Algorithms</a></h2>
+                    <div class="post-meta">Published: Jul 12, 2019 &bull; 9 min read</div>
+                    <p class="post-excerpt">Examining IBM's withdrawal of video surveillance products and the technical mechanisms behind real-time object-recognition software.</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Steal this template ➜ CC BY 4.0 &bull; MIT License</p>
+    </footer>
+</body>
+</html>
